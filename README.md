@@ -1,6 +1,6 @@
 # Sistema AVL de Razas de Animales
 
-**Proyecto Académico - Ciclo II 2024**
+**Proyecto Académico - Estructura de Datos - Ciclo II 2024**
 
 ## Descripción
 
